@@ -11,6 +11,7 @@ I work with companies that need a product built or scaled, teams that need a sen
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielebelfiorepc@gmail.com)
 [![AZ-400](https://img.shields.io/badge/AZ--400-DevOps%20Engineer%20Expert-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/41561321/credentials/b62de9b1f9d5eeb3)
 [![AZ-204](https://img.shields.io/badge/AZ--204-Azure%20Developer%20Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/41561321/credentials/54d4ecf2872f8e17)
+![Certified Vue Developer](https://img.shields.io/badge/Vue-Certified%20Developer-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 
 ---
 
